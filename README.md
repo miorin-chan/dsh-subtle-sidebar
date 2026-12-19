@@ -16,6 +16,6 @@ Use only one of these installation methods per profile.
 
 In the Chinese-language UI, the left sidebar starts collapsed to a narrow icon rail.
 
-<picture> <source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/main-dark.png"> <img width="768"
+<picture> <source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/main-dark.png"> <img width="800"
 alt="Collapsed left sidebar with a narrow icon rail" src="docs/assets/screenshots/main-light.png"> </picture>
 

@@ -17,5 +17,5 @@
 启动后左侧栏收起，只保留一列图标。
 
 <picture> <source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/main-dark.png"> <img
-width="768" alt="启动后收起的左侧栏与保留的图标条" src="docs/assets/screenshots/main-light.png"> </picture>
+width="800" alt="启动后收起的左侧栏与保留的图标条" src="docs/assets/screenshots/main-light.png"> </picture>
 
