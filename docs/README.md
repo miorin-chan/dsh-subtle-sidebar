@@ -6,7 +6,7 @@
 
 ## 启动收起
 
-插件在 `shell.overlay` 首次挂载时，通过 DSH 0.2.2-rc.5 的 AppFrame 标记确认左栏是否已经收起。
+插件在 `shell.overlay` 首次挂载时，通过当前 DSH 的 AppFrame 标记确认左栏是否已经收起。
 只在展开时调用 `layout.toggleSidebar()`，不接管用户后续的开关或侧栏快捷键设置。
 找不到布局框架时不切换。
 
