@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "owner": "@miorin/dsh-subtle-sidebar",
+  "items": [
+    {
+      "id": "enabled",
+      "control": "switch",
+      "title": {
+        "de": "Dezente Seitenleiste",
+        "en": "Subtle sidebar",
+        "es": "Barra lateral discreta",
+        "fr": "Barre latérale discrète",
+        "ja": "控えめなサイドバー",
+        "pt": "Barra lateral discreta",
+        "ru": "Ненавязчивая боковая панель",
+        "zh": "低调侧边栏"
+      },
+      "options": [
+        {
+          "id": "on",
+          "label": {
+            "de": "Ein",
+            "en": "On",
+            "es": "Activado",
+            "fr": "Activé",
+            "ja": "オン",
+            "pt": "Ativado",
+            "ru": "Вкл.",
+            "zh": "开启"
+          },
+          "target": { "enabled": true }
+        },
+        {
+          "id": "off",
+          "label": {
+            "de": "Aus",
+            "en": "Off",
+            "es": "Desactivado",
+            "fr": "Désactivé",
+            "ja": "オフ",
+            "pt": "Desativado",
+            "ru": "Выкл.",
+            "zh": "关闭"
+          },
+          "target": { "enabled": false }
+        }
+      ]
+    }
+  ]
+}
