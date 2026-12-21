@@ -5,6 +5,7 @@
     {
       "id": "enabled",
       "control": "switch",
+      "group": "@miorin/dsh-atlas-profile#layout",
       "title": {
         "de": "Dezente Seitenleiste",
         "en": "Subtle sidebar",
