@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Subtle sidebar",
-    "description": "Collapses the left sidebar on startup."
+    "description": "Collapses the left sidebar on startup.",
+    "detail": "docs/DETAIL.md"
   }
 }
