@@ -5,9 +5,7 @@
 Starts DeepSeek Harness with the left sidebar collapsed.
 The native toggle still opens it, and changing sessions leaves it alone.
 
-In Visual Atlas, **Subtle sidebar** is off by default and can be enabled independently.
-To install it separately, build the checkout with `pnpm install` and select the directory in **Plugins → Add plugin**.
-Use only one of these installation methods per profile.
+Build the checkout with `pnpm install`, select the directory in **Plugins → Add plugin**, and enable **Subtle sidebar**.
 
 [Project documentation](docs/README.md)
 
