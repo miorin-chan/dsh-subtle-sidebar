@@ -1,6 +1,6 @@
 {
   "name": "@miorin/dsh-subtle-sidebar",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "license": "MIT",
   "description": "Starts DeepSeek Harness with the left sidebar collapsed.",
   "type": "module",
