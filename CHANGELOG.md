@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.6 — 2026-12-28
+
+- Add an Atlas notice explaining how to reopen the sidebar to see your sessions after startup.
+
 ## 0.1.5 — 2026-12-26
 
 - Support the DSH 0.4.0 release line.
