@@ -7,9 +7,10 @@ import { createElement, useLayoutEffect, useRef } from 'react'
 const ID = 'dsh-subtle-sidebar'
 const SLOT = 'shell.overlay'
 
-export const inject = ['layout', 'slots']
+export const inject = ['layout', 'slots'] satisfies (keyof Context)[]
+type PluginContext = Pick<Context, (typeof inject)[number] | 'effect'>
 
-export function apply(ctx: Context): void {
+export function apply(ctx: PluginContext): void {
   const layout = ctx.layout
   let initialized = false
   function StartupCollapse() {
