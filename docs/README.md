@@ -15,4 +15,4 @@
 运行 `pnpm install --frozen-lockfile`、`npm test` 和 `npm run check`。
 从工作区根运行 `node tools/new-dsh-plugin/cli.mts --check plugins/dsh-subtle-sidebar`。
 升级 DSH 后，在一次性 profile 验证宽窗启动收起、窄窗不误展开以及后续会话切换保持状态。
-图标检查浅色和深色下 36 px 的视觉平衡，并确认与外观 Atlas 的激进侧边栏、倒反天罡相邻。
+图标检查浅色和深色下 36 px 的视觉平衡，并与「激进侧边栏」「交换快捷键」的图标并排比较。
